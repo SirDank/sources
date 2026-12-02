@@ -19,6 +19,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-02T19:13:43Z",
+          "localizedDescription": "New default touch layout with floating sticks, combat buttons that follow the game, mods that apply by themselves, Steam sign-in by QR code or password, shader effects, 12 languages, built-in JIT on StikJIT 2.0, and many fixes.",
+          "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.0.0/SKapsule.ipa",
+          "size": 91684413,
+          "sha256": "1524d37bbca1a5245334891344120c441d5f258c92c993c998f1b4d4817e439d",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "1.0.4",
           "buildVersion": "7",
           "date": "2026-11-13T13:36:45Z",
@@ -71,12 +81,12 @@
           "NSLocalNetworkUsageDescription": "SKapsule finds this device's debug service and pairs with itself to enable JIT, and connects to private game servers on your network."
         }
       },
-      "version": "1.0.4",
-      "versionDate": "2026-11-13T13:36:45Z",
-      "versionDescription": "Fixes the game freezing when opening the friends list with Steam sign-in.",
-      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v1.0.4/SKapsule.ipa",
-      "size": 90994558,
-      "sha256": "aeb83ee7efb1ef0c09e6009cc3a451ddfcfd9a8372bc7b282329da7f5c8bc89d"
+      "version": "2.0.0",
+      "versionDate": "2026-12-02T19:13:43Z",
+      "versionDescription": "New default touch layout with floating sticks, combat buttons that follow the game, mods that apply by themselves, Steam sign-in by QR code or password, shader effects, 12 languages, built-in JIT on StikJIT 2.0, and many fixes.",
+      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.0.0/SKapsule.ipa",
+      "size": 91684413,
+      "sha256": "1524d37bbca1a5245334891344120c441d5f258c92c993c998f1b4d4817e439d"
     }
   ],
   "news": [
