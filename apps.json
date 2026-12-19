@@ -19,6 +19,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "9",
+          "date": "2026-12-19T14:37:45Z",
+          "localizedDescription": "A Mods page, event effects (snow during Winterfest), the E button for The Watch, Silverweave (beta) and a redesigned home screen, plus LWJGL 3.4.3 and many fixes.",
+          "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.0/SKapsule.ipa",
+          "size": 93634256,
+          "sha256": "89c6edeffbd96a8307af945dfff89fe09ac67068e07d56ea64b437fb26151208",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "8",
           "date": "2026-12-02T19:13:43Z",
@@ -81,12 +91,12 @@
           "NSLocalNetworkUsageDescription": "SKapsule finds this device's debug service and pairs with itself to enable JIT, and connects to private game servers on your network."
         }
       },
-      "version": "2.0.0",
-      "versionDate": "2026-12-02T19:13:43Z",
-      "versionDescription": "New default touch layout with floating sticks, combat buttons that follow the game, mods that apply by themselves, Steam sign-in by QR code or password, shader effects, 12 languages, built-in JIT on StikJIT 2.0, and many fixes.",
-      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.0.0/SKapsule.ipa",
-      "size": 91684413,
-      "sha256": "1524d37bbca1a5245334891344120c441d5f258c92c993c998f1b4d4817e439d"
+      "version": "2.1.0",
+      "versionDate": "2026-12-19T14:37:45Z",
+      "versionDescription": "A Mods page, event effects (snow during Winterfest), the E button for The Watch, Silverweave (beta) and a redesigned home screen, plus LWJGL 3.4.3 and many fixes.",
+      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.0/SKapsule.ipa",
+      "size": 93634256,
+      "sha256": "89c6edeffbd96a8307af945dfff89fe09ac67068e07d56ea64b437fb26151208"
     }
   ],
   "news": [
