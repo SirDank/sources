@@ -19,6 +19,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.2",
+          "buildVersion": "11",
+          "date": "2026-12-20T09:46:16Z",
+          "localizedDescription": "Live events: the events service only answers a device that has asked for its status first, so the app now does that before loading the events.",
+          "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.2/SKapsule.ipa",
+          "size": 93635115,
+          "sha256": "2358d41dbe8daf796c542a8451fbdee2e27e4ea6ef2014612c527621504e2764",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.1.1",
           "buildVersion": "10",
           "date": "2026-12-20T06:08:42Z",
@@ -101,12 +111,12 @@
           "NSLocalNetworkUsageDescription": "SKapsule finds this device's debug service and pairs with itself to enable JIT, and connects to private game servers on your network."
         }
       },
-      "version": "2.1.1",
-      "versionDate": "2026-12-20T06:08:42Z",
-      "versionDescription": "Live events load again: the events service answered 500 to our request; it now sends a User-Agent and a per-install id the service accepts.",
-      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.1/SKapsule.ipa",
-      "size": 93634469,
-      "sha256": "371b84932e93357b80f6f8386a9acddf9c047bb0d06878d691384d805815bdfc"
+      "version": "2.1.2",
+      "versionDate": "2026-12-20T09:46:16Z",
+      "versionDescription": "Live events: the events service only answers a device that has asked for its status first, so the app now does that before loading the events.",
+      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.2/SKapsule.ipa",
+      "size": 93635115,
+      "sha256": "2358d41dbe8daf796c542a8451fbdee2e27e4ea6ef2014612c527621504e2764"
     }
   ],
   "news": [
