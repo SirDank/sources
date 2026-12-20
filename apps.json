@@ -19,6 +19,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "10",
+          "date": "2026-12-20T06:08:42Z",
+          "localizedDescription": "Live events load again: the events service answered 500 to our request; it now sends a User-Agent and a per-install id the service accepts.",
+          "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.1/SKapsule.ipa",
+          "size": 93634469,
+          "sha256": "371b84932e93357b80f6f8386a9acddf9c047bb0d06878d691384d805815bdfc",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "9",
           "date": "2026-12-19T14:37:45Z",
@@ -91,12 +101,12 @@
           "NSLocalNetworkUsageDescription": "SKapsule finds this device's debug service and pairs with itself to enable JIT, and connects to private game servers on your network."
         }
       },
-      "version": "2.1.0",
-      "versionDate": "2026-12-19T14:37:45Z",
-      "versionDescription": "A Mods page, event effects (snow during Winterfest), the E button for The Watch, Silverweave (beta) and a redesigned home screen, plus LWJGL 3.4.3 and many fixes.",
-      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.0/SKapsule.ipa",
-      "size": 93634256,
-      "sha256": "89c6edeffbd96a8307af945dfff89fe09ac67068e07d56ea64b437fb26151208"
+      "version": "2.1.1",
+      "versionDate": "2026-12-20T06:08:42Z",
+      "versionDescription": "Live events load again: the events service answered 500 to our request; it now sends a User-Agent and a per-install id the service accepts.",
+      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.1/SKapsule.ipa",
+      "size": 93634469,
+      "sha256": "371b84932e93357b80f6f8386a9acddf9c047bb0d06878d691384d805815bdfc"
     }
   ],
   "news": [
