@@ -19,6 +19,16 @@
       "category": "games",
       "versions": [
         {
+          "version": "2.1.3",
+          "buildVersion": "12",
+          "date": "2026-12-24T18:59:53Z",
+          "localizedDescription": "Event music, a map button, fixed or floating sticks, haptics per control and a new opening. Low Power Mode turns off effects and haptics. Fixes Auto rotate player, Sharp HUD with shader effects, stuck game updates and Steam sign-in after a dropped connection.",
+          "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.3/SKapsule.ipa",
+          "size": 97268272,
+          "sha256": "2a6c3641fec12b3bc46d1d8b8279f3207c7cb9955cfe84b3d63e93dadb374a96",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.1.2",
           "buildVersion": "11",
           "date": "2026-12-20T09:46:16Z",
@@ -111,12 +121,12 @@
           "NSLocalNetworkUsageDescription": "SKapsule finds this device's debug service and pairs with itself to enable JIT, and connects to private game servers on your network."
         }
       },
-      "version": "2.1.2",
-      "versionDate": "2026-12-20T09:46:16Z",
-      "versionDescription": "Live events: the events service only answers a device that has asked for its status first, so the app now does that before loading the events.",
-      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.2/SKapsule.ipa",
-      "size": 93635115,
-      "sha256": "2358d41dbe8daf796c542a8451fbdee2e27e4ea6ef2014612c527621504e2764"
+      "version": "2.1.3",
+      "versionDate": "2026-12-24T18:59:53Z",
+      "versionDescription": "Event music, a map button, fixed or floating sticks, haptics per control and a new opening. Low Power Mode turns off effects and haptics. Fixes Auto rotate player, Sharp HUD with shader effects, stuck game updates and Steam sign-in after a dropped connection.",
+      "downloadURL": "https://github.com/SKonstruct/SKapsule-iOS/releases/download/v2.1.3/SKapsule.ipa",
+      "size": 97268272,
+      "sha256": "2a6c3641fec12b3bc46d1d8b8279f3207c7cb9955cfe84b3d63e93dadb374a96"
     }
   ],
   "news": [
